@@ -2,7 +2,7 @@ Glim doesn't not implement a viewer for CI job logs. To complicate things, in ad
 
 To compensate over both of these issues, we need to do two things.
 
-# Configure an external program
+## Step 1: configure an external program
 
 We can use [tmux](https://github.com/tmux/tmux/wiki) for this.
 
@@ -17,7 +17,7 @@ open_job_command = "~/.config/glim/job-mgmt.sh tmux-split"
 ```
 
 
-# Use a Gitlab web session "stolen" from a browser
+## Step 2: use a Gitlab web session cookie "stolen" from a browser
 
 This allows us to download partial logs just like the web client does.
 
