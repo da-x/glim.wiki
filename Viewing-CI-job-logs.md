@@ -10,7 +10,7 @@ But don't lose hope - we can still make it work with Glim. Tune in.
 
 We can use [tmux](https://github.com/tmux/tmux/wiki) for this.
 
-Under the glim source, there's a helper script that will spawn tmux windows with an auto-updating job log. The job log is downloaded to `/tmp`. The only dependencies to have this work is the script, `bash`, and `tmux`. 
+Under the glim source, there's a [helper script](https://github.com/da-x/glim/tree/main/helpers/job-mgmt.sh) that will spawn tmux windows with an auto-updating job log. The job log is downloaded to `/tmp`. The only dependencies to have this work is the script, `bash`, and `tmux`. 
 
 You can copy the script to the same directory where `config.toml` is located.
 
