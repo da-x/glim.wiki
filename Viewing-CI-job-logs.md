@@ -1,7 +1,7 @@
 Glim doesn't not _directly_ implement a viewer for CI job logs. Also, to
 complicate things, in addition, as of July 2022, Gitlab does not provide an API
-for partially downloading job logs [see
-issues](https://gitlab.com/gitlab-org/gitlab/-/issues/216738).
+for partially downloading job logs ([see
+issue](https://gitlab.com/gitlab-org/gitlab/-/issues/216738)).
 
 But don't lose hope - we can still make it work with Glim. Tune in.
 
