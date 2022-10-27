@@ -24,9 +24,7 @@ open_job_command = "~/.config/glim/job-mgmt.sh tmux-split"
 
 ### Using `less`
 
-We can also have `glim` spawn `less` in tailing mode on a job log and wait for to exit.
-The config is similar to the above, but we use the `tail-pager` sub-command for `job-mgmt.sh`,
-and the `open_job_terminal` option:
+Alternatively, we can also have `glim` spawn `less` in tailing mode on a job log and wait for to exit. The config is similar to the above, but we use the `tail-pager` sub-command for `job-mgmt.sh`, and the `open_job_terminal` option:
 
 ```
 open_job_command = "~/.config/glim/job-mgmt.sh tail-pager"
